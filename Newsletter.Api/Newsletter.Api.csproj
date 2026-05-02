@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>e05ba5f9-4344-4dca-9254-04bfb10c566b</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Newsletter.Ai\Newsletter.Ai.csproj" />
+    <ProjectReference Include="..\Newsletter.Core\Newsletter.Core.csproj" />
+    <ProjectReference Include="..\Newsletter.Infra\Newsletter.Infra.csproj" />
+  </ItemGroup>
+
+</Project>
